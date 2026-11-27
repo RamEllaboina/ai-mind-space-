@@ -1,0 +1,80 @@
+﻿
+> ai-mindspace@0.0.0 build
+> vite build
+
+[36mvite v8.3.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+Γ£ô 2435 modules transformed.
+rendering chunks...
+node.exe : [31mΓ£ù[39m Build failed 
+in 783ms
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecif 
+   ied: ([31mΓ£ù[39m Build failed in  
+   783ms:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCom 
+   mandError
+ 
+[31merror during build:
+[31mBuild failed with 1 error:
+
+[31m[MISSING_EXPORT] [0m"Github" is 
+not exported by "node_modules/lucide-rea
+ct/dist/esm/lucide-react.mjs".
+   [38;5;246mΓò¡[0m[38;5;246mΓöÇ[0m
+[38;5;246m[[0m 
+src/components/GithubModal.jsx:4:10 
+[38;5;246m][0m
+   [38;5;246mΓöé[0m
+ [38;5;246m4 Γöé[0m [38;5;249mi[0m[
+38;5;249mm[0m[38;5;249mp[0m[38;5;249
+mo[0m[38;5;249mr[0m[38;5;249mt[0m[
+38;5;249m 
+[0m[38;5;249m{[0m[38;5;249m 
+[0mGithub[38;5;249m,[0m[38;5;249m [
+0m[38;5;249mP[0m[38;5;249ml[0m[38;5
+;249ma[0m[38;5;249my[0m[38;5;249m 
+[0m[38;5;249m}[0m[38;5;249m [0m[38
+;5;249mf[0m[38;5;249mr[0m[38;5;249mo
+[0m[38;5;249mm[0m[38;5;249m [0m[38
+;5;249m"[0m[38;5;249ml[0m[38;5;249mu
+[0m[38;5;249mc[0m[38;5;249mi[0m[38
+;5;249md[0m[38;5;249me[0m[38;5;249m-
+[0m[38;5;249mr[0m[38;5;249me[0m[38
+;5;249ma[0m[38;5;249mc[0m[38;5;249mt
+[0m[38;5;249m"[0m[38;5;249m;[0m
+ [38;5;240m  Γöé[0m          
+ΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇ  
+ [38;5;240m  Γöé[0m             
+Γò░ΓöÇΓöÇΓöÇΓöÇ Missing export
+[38;5;246mΓöÇΓöÇΓöÇΓò»[0m
+[31m
+    at 
+aggregateBindingErrorsIntoJsError (file:
+///C:/A/AI%20MindSpace/node_modules/roll
+down/dist/shared/error-CRNyaqoL.mjs:48:1
+8)
+    at unwrapBindingResult (file:///C:/A
+/AI%20MindSpace/node_modules/rolldown/di
+st/shared/error-CRNyaqoL.mjs:18:128)
+    at #build (file:///C:/A/AI%20MindSpa
+ce/node_modules/rolldown/dist/shared/rol
+ldown-B-jRyK4b.mjs:133:34)
+    at async buildEnvironment (file:///C
+:/A/AI%20MindSpace/node_modules/vite/dis
+t/node/chunks/node.js:34082:66)
+    at async Object.build (file:///C:/A/
+AI%20MindSpace/node_modules/vite/dist/no
+de/chunks/node.js:34503:19)
+    at async Object.buildApp (file:///C:
+/A/AI%20MindSpace/node_modules/vite/dist
+/node/chunks/node.js:34500:153)
+    at async CAC.<anonymous> (file:///C:
+/A/AI%20MindSpace/node_modules/vite/dist
+/node/cli.js:780:3) {
+  errors: [Getter/Setter]
+}[39m
